@@ -1,0 +1,56 @@
+/*
+ * Copyright (c) 2023 Huawei Device Co., Ltd.
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:/Users/17867/.ohos/config/openharmony/default_Calculator_3sUeAvJlatBZ8cZvJgNNfQ5o4D9kXm6xwLAmbRfZ4Nc=.cer",
+          "storePassword": "0000001B2F4D0E44C1637C04B442C8C2147EC9136C0EF7D3D8FECAF266EF42AEEDCFE433E867F746955281",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BF50948AD25E05F536BD1FF6959125F256D77F6BEC90F46CA09B2E49143A18F20F504C7CD4B2298",
+          "profile": "C:/Users/17867/.ohos/config/openharmony/default_Calculator_3sUeAvJlatBZ8cZvJgNNfQ5o4D9kXm6xwLAmbRfZ4Nc=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/17867/.ohos/config/openharmony/default_Calculator_3sUeAvJlatBZ8cZvJgNNfQ5o4D9kXm6xwLAmbRfZ4Nc=.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 12,
+        "compatibleSdkVersion": 12,
+        "runtimeOS": "OpenHarmony"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
